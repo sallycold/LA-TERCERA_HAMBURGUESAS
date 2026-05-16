@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR navbar → activa el menú de Bootstrap, navbar-dark  texto claro custom-navbar  tu clase personalizada shadow → sombra (más moderno) -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+
+    <!-- Logo  -->
+    <a class="navbar-brand fw-bold text-warning" href="#">
+       LA TERCERA
+    </a>
+
+    <!-- Boton hamburguesa activa abrir/cerrar , data-bs-target="#menu" indica que menu abrir-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"> 
+      <!-- Dibuja el icono ☰ automáticamente-->
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu collapse permite ocultarlo -->
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto text-center">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#inicio">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#servicios">Servicios</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#catalogo">Catalogo</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<section id="inicio">
+<!-- HEADER bg-danger fondo rojo ,  py-5  espacio arriba y abajo (padding vertical)-->
+<div class="bg-danger text-center text-white py-5">
+  <h1 class="fw-bold display-4">LA TERCERA</h1>
+  <p class="lead">El bar de los hermanos Gush</p>
+</div>
+<!-- CONTENIDO -->
+<div class="container mt-4">
+  <p class="text-center">Bienvenido a nuestra bar , las bebidas son a eleccion</p>
+</div>
+ </section>
+
+
+
+<!-- CATALOGO -->
+<section id="catalogo" class="container my-5">
+  <h1 class="text-center mb-4">CATALOGO</h1>
+
+  <div class="row text-center">
+
+    <!-- Producto 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="empanadas.jpg" width="354" height="236" >
+        <div class="card-body">
+          <h5 class="card-title">Empandas</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="pizza.webp" class="img-fluid w-80">
+        <div class="card-body">
+          <h5 class="card-title">Pizza</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="picadas.avif" class="img-fluid w-70">
+        <div class="card-body">
+          <h5 class="card-title">Picadas</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<br><br><br><br>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Servicios -->
+       
+      <div class="col-md-6 mb-3">
+        <section id="servicios">
+        <h5>Servicios</h5>
+      
+        <p class="mb-1">💃🎤 Musica y Comedia en vivo 🎭 </p>
+        <p class="mb-1">🔥 Comida rápida de calidad</p>
+        </section>
+      </div>
+      
+
+      <!-- Contacto -->
+      <div class="col-md-6 mb-3">
+        <section id="contacto">
+        <h5>Contacto</h5>
+        <p class="mb-1">📞 Teléfono: 11-1234-5678</p>
+        <p class="mb-1">📍 Dirección: Buenos Aires</p>
+        </section>
+      </div>
+
+    </div>
+    <br><br><br>
+   
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
